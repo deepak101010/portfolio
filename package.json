@@ -1,0 +1,30 @@
+{
+  "name": "deepak-keshri-portfolio",
+  "version": "1.0.0",
+  "description": "Modern portfolio website for Deepak Keshri with React frontend and Node.js backend",
+  "scripts": {
+    "start": "node start.js",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "build:all": "npm run build:frontend && npm run build:backend"
+  },
+  "keywords": [
+    "portfolio", 
+    "react", 
+    "nodejs", 
+    "typescript", 
+    "mongodb", 
+    "jwt",
+    "tailwindcss"
+  ],
+  "author": "Deepak Keshri <deepakkeshri263@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepak101010/deepak-keshri-portfolio.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
